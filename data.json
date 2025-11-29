@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "age": 25,
+      "city": "New York"
+    },
+    {
+      "id": 2,
+      "name": "Michael Smith",
+      "email": "michael.smith@example.com",
+      "age": 31,
+      "city": "Los Angeles"
+    },
+    {
+      "id": 3,
+      "name": "Sophia Brown",
+      "email": "sophia.brown@example.com",
+      "age": 22,
+      "city": "Chicago"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "age": 28,
+      "city": "Houston"
+    },
+    {
+      "id": 5,
+      "name": "Emma Davis",
+      "email": "emma.davis@example.com",
+      "age": 30,
+      "city": "Miami"
+    },
+    {
+      "id": 6,
+      "name": "James Miller",
+      "email": "james.miller@example.com",
+      "age": 35,
+      "city": "Seattle"
+    },
+    {
+      "id": 7,
+      "name": "Olivia Taylor",
+      "email": "olivia.taylor@example.com",
+      "age": 27,
+      "city": "Boston"
+    }
+  ]
+}
